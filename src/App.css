@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: "Poppins", sans-serif;
+}
+
+/* Navbar */
+
+.navabar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  width:100%;
+  font-weight:600;
+  border-bottom:1px solid rgb(196,21,21);
+  margin-bottom:50px;
+}
+
+ul{
+  display:flex;
+  list-style:none;
+  transform:scale(0);
+  animation:zoom-in 1.5s ease forwards;
+}
+
+ul li{
+  margin-right:50px;
+}
+
+.navabar img{
+  width:70px;
+  padding-left:50px;
+}
+
+.btn1{
+  margin-right:50px;
+  background-color:rgb(196,21,21);
+  border:0;
+  color:white;
+  padding:10px 20px;
+  cursor:pointer;
+  font-weight:600;
+  transition:0.3s ease;
+}
+
+.btn1:hover{
+  background-color:transparent;
+  border:1px solid rgb(196,21,21);
+  color:rgb(196,21,21);
+}
+
+/* Hero Section */
+
+.Hero{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.left{
+  margin-left:100px;
+  transform:translateX(-500px);
+  animation:left-right 1.5s ease forwards;
+}
+
+@keyframes left-right{
+  100%{
+    transform:translateX(0px);
+  }
+}
+
+.title{
+  font-size:90px;
+  font-weight:800;
+  line-height:1.2;
+}
+
+.left p{
+  font-size:20px;
+  font-weight:500;
+  margin-top:20px;
+}
+
+.btns{
+  margin-top:30px;
+}
+
+.btn2{
+  background-color:transparent;
+  border:1px solid rgb(196,21,21);
+  color:rgb(196,21,21);
+  padding:10px 20px;
+  cursor:pointer;
+  font-weight:600;
+  transition:0.3s ease;
+}
+
+.btn2:hover{
+  background-color:rgb(196,21,21);
+  color:white;
+}
+
+.social{
+  margin-top:20px;
+}
+
+.social-icons{
+  display:flex;
+  align-items:center;
+  gap:15px;
+  margin-top:10px;
+}
+
+.social-1{
+  font-size:19px;
+}
+
+.social-icons img{
+  width:40px;
+}
+
+.right{
+  width:700px;
+  transform:scale(0);
+  animation:zoom-in 1.5s ease forwards;
+}
+
+.right img{
+  width:100%;
+}
+
+@keyframes zoom-in{
+  100%{
+    transform:scale(1);
+  }
+}
